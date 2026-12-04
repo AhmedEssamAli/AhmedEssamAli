@@ -1,0 +1,14 @@
+Dear Hiring Team,
+
+I am applying for the Head of Rider Experience role at Glovo in Barcelona. I have spent 12 years designing and running support operations at Teleperformance and have used data to balance experience against cost. Your three main requirements map to my work as follows.
+
+Support channel strategy and automation: I designed self-service and in-app AI deflection that reduced contact rate 14% and deployed GenAI agent-assist tools that replaced 50% of the support coaches needed during speed-to-proficiency.
+
+Data and competing metrics: I built Power BI dashboards with intelligent-routing and voice-of-customer analytics, use SQL and Python, and redesigned the KPI matrix for end-to-end customer experience visibility.
+
+Cross-functional change and coaching: I partnered with Business Development to launch 3 new lines of business in 12 months, coached 11 supervisors and mentored 6 Operations Managers. I applied Lean Six Sigma root cause analysis to cut average handle time 14%.
+
+I hold an EMBA from Cardiff and a Lean Six Sigma Green Belt. I am Egyptian and would need Spanish work authorization and relocation to Barcelona. I would welcome a conversation.
+
+Sincerely,
+Ahmed Essam Ali
